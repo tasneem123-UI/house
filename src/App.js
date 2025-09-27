@@ -1,23 +1,18 @@
-import logo from './logo.svg';
 import './App.css';
+import Home from "./Home.jsx";
+import Navbar from "./Navbar.jsx";
+import Houses from "./Houses.jsx";
+import A from './A.jsx';
+import { housesData } from './Date.js';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Navbar />
+      <Home />
+      <A />
+      {/* نمرر البيانات كاملة كم props */}
+      {/* <Houses housesData={housesData} /> */}
     </div>
   );
 }
